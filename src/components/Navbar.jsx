@@ -1,29 +1,62 @@
 import { Link } from "react-router-dom";
 
-function Navbar() {
-  return (
-    <nav
-      style={{
-        background: "#1976d2",
-        padding: "15px",
-        display: "flex",
-        justifyContent: "space-between",
-        alignItems: "center",
-      }}
-    >
-      <h2 style={{ color: "white" }}>Live Auction Platform</h2>
+import {
+FaBell,
+FaUserCircle,
+FaGavel
+}
+from "react-icons/fa";
 
-      <div>
-        <Link to="/login">
-          <button style={{ marginRight: "10px" }}>Login</button>
-        </Link>
+import "../css/Navbar.css";
 
-        <Link to="/register">
-          <button>Register</button>
-        </Link>
-      </div>
-    </nav>
-  );
+function Navbar(){
+
+return(
+
+<div className="navbar">
+
+<div className="logo">
+
+<FaGavel/>
+
+&nbsp;
+
+LiveAuction
+
+</div>
+
+<div className="menu">
+
+<Link to="/">Home</Link>
+
+<Link to="/buyer">Auctions</Link>
+
+<Link to="/seller">Sell</Link>
+
+<Link to="/">Categories</Link>
+
+</div>
+
+<input
+
+className="search"
+
+placeholder="Search Auctions..."
+
+ />
+
+<div className="icons">
+
+<FaBell/>
+
+<FaUserCircle/>
+
+</div>
+
+</div>
+
+);
+
 }
 
 export default Navbar;

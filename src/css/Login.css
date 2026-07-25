@@ -1,0 +1,137 @@
+body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:#0f172a;
+}
+
+.login-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+ 
+     background:
+    linear-gradient(rgba(5,15,35,.75),rgba(5,15,35,.85)),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.login-card{
+
+    width:430px;
+
+    padding:45px;
+
+    border-radius:25px;
+
+    background:rgba(15,23,42,0.75);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:0 25px 60px rgba(0,0,0,.45);
+
+    color:white;
+
+}
+
+.login-card h1{
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+}
+
+.login-card p{
+
+    text-align:center;
+
+    color:#cbd5e1;
+
+    margin-bottom:30px;
+
+}
+
+.input-box{
+
+     
+
+    width:100%;
+
+    padding:16px;
+
+    margin-bottom:20px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+    font-size:16px;
+
+    outline:none;
+
+    box-sizing:border-box;
+     
+    .input-box::placeholder{
+    color:#d1d5db;
+}
+
+
+}
+
+.login-btn{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(90deg,#2563eb,#7c3aed);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.login-btn:hover{
+
+    background:#1d4ed8;
+
+    box-shadow:0 10px 25px rgba(37,99,235,.5);
+
+}
+
+.bottom-link{
+
+    text-align:center;
+
+    margin-top:20px;
+
+}
+
+.bottom-link a{
+
+    color:#60a5fa;
+
+    text-decoration:none;
+
+}

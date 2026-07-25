@@ -17,7 +17,7 @@ function App() {
         <Route path="/register" element={<Register />} />
         <Route path="/seller" element={<SellerDashboard />} />
         <Route path="/buyer" element={<BuyerDashboard />} />
-        <Route path="/auction" element={<AuctionDetails />} />
+        <Route path="/auction/:id" element={<AuctionDetails />} />
 
         <Route path="*" element={<NotFound />} />
       </Routes>
